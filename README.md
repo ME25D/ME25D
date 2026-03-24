@@ -1,21 +1,21 @@
-# ⚡ Systems Architect | Quant Engineering | AI Orchestration
+# Software Engineer | Machine Learning & Systems
 
-Welcome to the War Room. I build decoupled, ultra-low latency trading systems and autonomous OS-level automation frameworks. Currently focused on architecting multi-agent LLM routers and bridging the gap between hardware execution and cognitive AI.
+Building decoupled ML pipelines and automation tools. Focused on competitive machine learning, high-performance systems programming, and agentic AI orchestration.
+*Software Engineering @ Atatürk University.*
 
-### 🎯 Current Operations & Focus
-* **High-Frequency & Swing Quant Systems:** Developing "Omni-Quant", a polyglot (Python/C++) trading architecture with dynamic thresholding, strict risk isolation, and Kelly Criterion sizing for TEKNOFEST 2026.
-* **Agentic AI Integration:** Orchestrating multi-LLM (DeepSeek, Claude, Gemini) cross-validation engines for zero-hallucination outputs in physics data analysis (Targeting **GSoC 2026 - ML4SCI**).
-* **OS Automation:** Creator of OtoKurulum, a silent, background-executing Windows package manager built on a decoupled Electron/Python architecture.
+### 📊 Performance & Evidence
+* **Zindi Financial Health Challenge:** Built a decoupled 4-phase optimization pipeline (LGBM/XGB/CatBoost). Validated **OOF F1-Score: 0.8633** (Highly imbalanced data).
+* **OtoKurulum-OS-Automation:** Engineered a silent Windows package orchestrator bypassing manual setups via `winget` CLI. Integrated a decoupled Electron.js UI with a Python OS-execution engine.
 
-### 🛠️ Arsenal
-* **Core:** Python, C++, C, JavaScript (Node/Electron)
-* **Data & AI:** XGBoost, LightGBM, Optuna, Scikit-Learn, PyPortfolioOpt
+### 🚧 Active Prototypes & R&D
+* **HEP Data DQM (GSoC 2026 - ML4SCI):** Prototyping a multi-agent LLM routing engine for cross-validated anomaly detection in High Energy Physics.
+* **BirdCLEF 2026 (Kaggle):** Audio species classification (Feature engineering phase).
+* **Omni-Quant (TEKNOFEST 2026):** Designing a polyglot (Python/C++) trading architecture with strict risk isolation.
+
+### 🛠️ Stack
+* **Languages:** Python, C++, C, JavaScript (Node/Electron)
+* **Data Science:** XGBoost, LightGBM, CatBoost, Optuna, Scikit-Learn
 * **Infrastructure:** ZeroMQ, Docker, WSL2, IPC Messaging
 
-### 🌍 Global Presence & Engineering Philosophy
-* **Software Engineering** at Atatürk University (Currently executing intense, project-focused independent research).
-* **Multilingual Technical Profiling:** Fluent in Turkish, targeting professional fluency in English and French for global integration.
-* **Discipline:** Optimizing both system latency and personal uptime (utilizing Da Vinci polyphasic sleep routines). Best code is deployed while fueled by classic Jazz and Frank Sinatra.
-
 ---
-*"Building robust architectures, not just writing code."*
+> *"Optimizing for zero latency in systems, and zero hallucinations in AI."*
